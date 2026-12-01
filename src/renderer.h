@@ -225,7 +225,6 @@ inline void drawBirdPlaceholder(TFT_eSprite &canvas, int x, int y, float vy, Bir
     int skinIdx = (int)skin;
     if (skinIdx < 0 || skinIdx >= SKIN_COUNT) skinIdx = 0;
 
-    // Usa apenas os 3 frames de voo (0, 1, 2); o frame 3 e exclusivo da morte
     static const int flapCycle[4] = {0, 1, 2, 1};
     int frame;
     if (vy < -0.5f) {
@@ -318,7 +317,7 @@ inline void drawHUD(TFT_eSprite &canvas, const GameData &g) {
     canvas.drawPixel(ix + 5, iy + 6, COL_UI_OUTLINE);
 
     int barX = 15, barY = 6, barW = 41, barH = 8;
-    int statusY = barY + 13; // Mais espaco abaixo da barra e do icone
+    int statusY = barY + 13; 
     drawPixelBox(canvas, barX, barY, barW, barH, COL_UI_WOOD_DK, COL_UI_OUTLINE, COL_UI_WOOD);
 
     int innerX = barX + 1;

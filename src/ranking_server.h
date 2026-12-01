@@ -561,9 +561,9 @@ document.getElementById("claimForm").addEventListener("submit", async (e) => {
       ctx.fillRect(ix + 5, cl.y - 3, 14, 4);
     }
 
-    drawTiledLayer(S.bg0, 0.15); // montanhas
-    drawTiledLayer(S.bg1, 0.35); // cidade fundo
-    drawTiledLayer(S.bg2, 0.60); // cidade frente
+    drawTiledLayer(S.bg0, 0.15); 
+    drawTiledLayer(S.bg1, 0.35); 
+    drawTiledLayer(S.bg2, 0.60);
     let maxPipeX = 0;
 
     for (const p of pipes) {
